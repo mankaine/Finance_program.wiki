@@ -4,8 +4,7 @@
 Okay, let's talk about importing transactions. Each file that is to be imported must follow a specific format, shown in this .txt.
 
 ###### 2016_8_aug.txt
-<pre><code>
-                            August 2016 Transactions                            
+<pre><code>                            August 2016 Transactions                            
 --------------------------------------------------------------------------------
                                     Revenues                                    
 --------------------------------------------------------------------------------
