@@ -1,20 +1,4 @@
-    ) )        /\
-   =====      /  \
-  _|___|_____/ __ \____________
- |::::::::::/ |  | \:::::::::::|
- |:::::::::/  ====  \::::::::::|
- |::::::::/__________\:::::::::|
- |_________|  ____  |__________|
-  | ______ | / || \ | _______ |
-  ||  |   || ====== ||   |   ||
-  ||--+---|| |    | ||---+---||
-  ||__|___|| |   o| ||___|___||
-  |========| |____| |=========|
- (^^-^^^^^-|________|-^^^--^^^)
- (,, , ,, ,/________\,,,, ,, ,)
-','',,,,' /__________\,,,',',;;
-
-# FINANCE PROGRAM WIKI HOME
+# FINANCE PROGRAM WIKI
 
 #### Universal Notes:
 1. Every function that contains a loop, except those that have the option to exit out of a menu, has implemented a break word. The word's value can be edited in Settings.
